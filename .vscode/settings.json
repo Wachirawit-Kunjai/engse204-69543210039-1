@@ -1,0 +1,11 @@
+{
+    "java.debug.settings.onBuildFailureProceed": false,
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-1.7",
+            "path": "C:\\Program Files\\Java\\latest\\jdk-27",
+            "default": true
+        }
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
